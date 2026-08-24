@@ -1,0 +1,1009 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-24T13:21:24.165Z",
+  "runtimePath": "D:\\project\\wallpaper-engine\\blue-archive\\wallpaper-kisaki-swimsuit\\public\\vendor\\spine-webgl-4.2.js",
+  "source": {
+    "skeleton": "local-assets/original/model/my-character.skel",
+    "atlas": "local-assets/original/model/my-character.atlas",
+    "skeletonBytes": 819906,
+    "atlasBytes": 13630,
+    "spineVersion": "4.2.33"
+  },
+  "skeleton": {
+    "width": 7033.2275390625,
+    "height": 5409.6865234375,
+    "animations": 21
+  },
+  "animations": [
+    {
+      "name": "Dummy",
+      "duration": 0.03333333507180214,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Eye_Close_01",
+      "duration": 0.6000000238418579,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Idle_01",
+      "duration": 8,
+      "backgroundEffectTranslateTimelines": 4
+    },
+    {
+      "name": "Idle_01_R",
+      "duration": 15.000000953674316,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "LookEnd_01_M",
+      "duration": 0.6666666865348816,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Look_01_M",
+      "duration": 0.3333333432674408,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "PatEnd_01_M",
+      "duration": 1.6666667461395264,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Pat_01_M",
+      "duration": 1.3333333730697632,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Pat_02_M",
+      "duration": 0.3333333432674408,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Smok_00_R",
+      "duration": 100.00000762939453,
+      "backgroundEffectTranslateTimelines": 16
+    },
+    {
+      "name": "Start_Idle_01",
+      "duration": 25.166667938232422,
+      "backgroundEffectTranslateTimelines": 38
+    },
+    {
+      "name": "Talk_01_A",
+      "duration": 20.666667938232422,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_01_M",
+      "duration": 20.666667938232422,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_02_A",
+      "duration": 18,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_02_M",
+      "duration": 18,
+      "backgroundEffectTranslateTimelines": 1
+    },
+    {
+      "name": "Talk_03_A",
+      "duration": 25.000001907348633,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_03_M",
+      "duration": 25.000001907348633,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_04_A",
+      "duration": 21.33333396911621,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_04_M",
+      "duration": 21.33333396911621,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_05_A",
+      "duration": 25.33333396911621,
+      "backgroundEffectTranslateTimelines": 0
+    },
+    {
+      "name": "Talk_05_M",
+      "duration": 25.33333396911621,
+      "backgroundEffectTranslateTimelines": 0
+    }
+  ],
+  "violations": [
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_010",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4168.919921875,
+          0.0001220703125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.095437384415238
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_012",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4180.1474609375,
+          -18.1055908203125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.133531126962541
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_016",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3126.2822265625,
+          30.93157958984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 10.570716880293151
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_018",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3883.506591796875,
+          181.558349609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 13.144774624144667
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_02",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          5254.33984375,
+          338.5980224609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 17.802174211767674
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_08",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          6793.0947265625,
+          120.485107421875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 22.971585629069235
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_01",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4364.10107421875,
+          -572.0028076171875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.881563826807804
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_06",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          2845.7314453125,
+          -421.04095458984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 9.726378201607886
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_017",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          6793.0947265625,
+          120.485107421875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 22.971585629069235
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_022",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          5254.33984375,
+          338.5980224609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 17.802174211767674
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_025",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4364.10107421875,
+          -572.0028076171875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.881563826807804
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_026",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          2845.7314453125,
+          -421.04095458984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 9.726378201607886
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_027",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3883.506591796875,
+          181.558349609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 13.144774624144667
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_028",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3126.2822265625,
+          30.93157958984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 10.570716880293151
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_030",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4180.1474609375,
+          -18.1055908203125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.133531126962541
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "error",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_031",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4168.919921875,
+          0.0001220703125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.095437384415238
+    }
+  ],
+  "ignoredViolations": [
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_010",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4168.919921875,
+          0.0001220703125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.095437384415238,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_012",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4180.1474609375,
+          -18.1055908203125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.133531126962541,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_016",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3126.2822265625,
+          30.93157958984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 10.570716880293151,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_018",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3883.506591796875,
+          181.558349609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 13.144774624144667,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_02",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          5254.33984375,
+          338.5980224609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 17.802174211767674,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_08",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          6793.0947265625,
+          120.485107421875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 22.971585629069235,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_01",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4364.10107421875,
+          -572.0028076171875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.881563826807804,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_06",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          2845.7314453125,
+          -421.04095458984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 9.726378201607886,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_017",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          6793.0947265625,
+          120.485107421875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 22.971585629069235,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_022",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          5254.33984375,
+          338.5980224609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 17.802174211767674,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_025",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4364.10107421875,
+          -572.0028076171875
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.881563826807804,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_026",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          2845.7314453125,
+          -421.04095458984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 9.726378201607886,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_027",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3883.506591796875,
+          181.558349609375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 13.144774624144667,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_028",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          3126.2822265625,
+          30.93157958984375
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 10.570716880293151,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_030",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4180.1474609375,
+          -18.1055908203125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.133531126962541,
+      "reason": "intro_terminal_background_exit"
+    },
+    {
+      "code": "spine_animation_terminal_background_reset",
+      "severity": "info",
+      "animation": "Start_Idle_01",
+      "bone": "Fx_Fog_031",
+      "duration": 25.166667938232422,
+      "timeline": "TranslateTimeline",
+      "previous": {
+        "time": 25.13333511352539,
+        "value": [
+          25.13333511352539,
+          4168.919921875,
+          0.0001220703125
+        ]
+      },
+      "last": {
+        "time": 25.166667938232422,
+        "value": [
+          25.166667938232422,
+          0,
+          0
+        ]
+      },
+      "deltaSeconds": 0.03333282470703125,
+      "previousDeltaSeconds": 4.633333206176758,
+      "normalizedSpeed": 14.095437384415238,
+      "reason": "intro_terminal_background_exit"
+    }
+  ],
+  "status": "passed"
+}
